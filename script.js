@@ -2,7 +2,7 @@ function toCase(text) {
   // write your code here
 
  if(text = ""){
-	return "-"
+	return '-'
  }
  
  var a = `${text.toLowerCase()} - ${text.toUpperCase()}`
